@@ -1,1 +1,1 @@
-Welcome to the spoiler wiki!
+Welcome to the spoiler wiki
